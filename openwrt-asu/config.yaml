@@ -21,3 +21,8 @@ schema:
   docker_host: str?
   uvicorn_host: str
   uvicorn_port: int
+privileged:
+  - SYS_ADMIN
+apparmor: false
+devices:
+  - /dev/fuse

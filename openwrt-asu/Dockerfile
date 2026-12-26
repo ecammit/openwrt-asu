@@ -2,7 +2,8 @@ ARG BUILD_FROM=docker.io/openwrt/asu:latest
 FROM ${BUILD_FROM}
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends jq redis-server \
+    && apt-get install -y --no-install-recommends \
+       jq redis-server podman fuse-overlayfs slirp4netns uidmap \
     && rm -rf /var/lib/apt/lists/*
 
 COPY run.sh /run.sh
