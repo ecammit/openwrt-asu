@@ -26,3 +26,7 @@ schema:
   docker_host: str?
   uvicorn_host: str
   uvicorn_port: int
+ingress: true
+ingress_port: 8000
+panel_title: "OpenWrt ASU"
+panel_icon: mdi:router-wireless
