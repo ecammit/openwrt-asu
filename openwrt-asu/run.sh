@@ -36,6 +36,11 @@ for _ in $(seq 1 20); do
   sleep 0.25
 done
 
+# Ensure the Podman network expected by asu/build.py exists
+if ! podman network exists asu-build >/dev/null 2>&1; then
+  podman network create asu-build
+fi
+
 export REDIS_URL
 export ASU_PUBLIC_DIR="$PUBLIC_DIR"
 export CONTAINER_HOST="unix:///var/podman.sock"
