@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/openwrt/asu:latest
+ARG BUILD_FROM=docker.io/openwrt/asu:latest
 FROM ${BUILD_FROM}
 
 RUN apt-get update \
