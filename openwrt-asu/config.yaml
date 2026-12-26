@@ -23,6 +23,8 @@ schema:
   uvicorn_port: int
 privileged:
   - SYS_ADMIN
+  - NET_ADMIN
+  - NET_RAW
 apparmor: false
 devices:
   - /dev/fuse
