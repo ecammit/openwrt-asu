@@ -1,16 +1,11 @@
 name: OpenWrt Attended Sysupgrade Server
 version: "0.1.0"
 slug: openwrt_asu
-description: Local Redis, ASU API server, and worker scaffold for OpenWrt firmware builds
+description: Local Redis, ASU API server, and worker for OpenWrt firmware builds
 arch:
   - amd64
   - aarch64
 init: false
-panel_icon: mdi:router-wireless
-ports:
-  8000/tcp: 8123
-ports_description:
-  8000/tcp: ASU API / web port (mapped to 8123 on LAN)
 map:
   - app_config:rw
   - share:rw
@@ -26,7 +21,3 @@ schema:
   docker_host: str?
   uvicorn_host: str
   uvicorn_port: int
-ingress: true
-ingress_port: 8000
-panel_title: "OpenWrt ASU"
-panel_icon: mdi:router-wireless
